@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11 04:28:02 EST",
+  "lastUpdated": "2026-12-11 05:59:42 EST",
   "accounts": [
     {
       "name": "Main",
@@ -138,13 +138,13 @@
           "shares": 2.0,
           "avgCost": 244.185,
           "currency": "USD",
-          "currentPrice": 199.7737,
-          "change": 1.7794,
+          "currentPrice": 199.6192,
+          "change": 1.778,
           "changePercent": 0.9,
-          "marketValue": 399.55,
+          "marketValue": 399.24,
           "costBasis": 488.37,
-          "gainLoss": -88.82,
-          "gainLossPercent": -18.19
+          "gainLoss": -89.13,
+          "gainLossPercent": -18.25
         },
         {
           "symbol": "SURG.V",
@@ -331,9 +331,9 @@
       ],
       "summary": {
         "totalCost": 27372.94,
-        "totalMarketValue": 30103.55,
-        "totalGainLoss": 2730.61,
-        "totalGainLossPercent": 9.98,
+        "totalMarketValue": 30103.24,
+        "totalGainLoss": 2730.3,
+        "totalGainLossPercent": 9.97,
         "cashBalance": 10158.74
       }
     },
@@ -506,10 +506,10 @@
   ],
   "totalSummary": {
     "totalCost": 34053.11,
-    "totalMarketValue": 37356.27,
-    "totalGainLoss": 3303.16,
+    "totalMarketValue": 37355.96,
+    "totalGainLoss": 3302.85,
     "totalGainLossPercent": 9.7,
     "totalCash": 10301.1,
-    "totalValue": 47657.37
+    "totalValue": 47657.06
   }
 }
